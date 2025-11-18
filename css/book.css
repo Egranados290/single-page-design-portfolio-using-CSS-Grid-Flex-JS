@@ -1,0 +1,53 @@
+.book {
+    position: relative;
+    padding-block: 40px;
+    padding-inline: 16px;
+    border-radius: 10px;
+    background: var(--color-neutral-900);
+
+    /* flex */
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-direction: column;
+
+    .info_book {
+        text-align: center;
+        color: var(--color-neutral-0);
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        .title_book {
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .description_book {
+            font-size: 1.125rem;
+            font-weight: 500;
+            line-height: 1.5;
+            color: var(--color-neutral-200);
+        }
+    }
+}
+
+@media (width >=48rem) {
+    .book {
+        padding-block: 64px;
+        padding-inline: 82px;
+    }
+}
+
+@media (width >=81.25rem) {
+    .book {
+        flex-direction: row;
+        justify-content: space-between;
+
+        .info_book {
+            width: 540px;
+            text-align: left;
+        }
+    }
+}

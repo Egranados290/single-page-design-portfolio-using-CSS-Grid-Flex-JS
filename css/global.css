@@ -1,0 +1,57 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding-block: 24px 0;
+    font-family: var(--font-site);
+    background: var(--color-neutral-200);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    font-family: var(--font-site);
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font: inherit;
+    color: inherit;
+    outline: none;
+    font-family: var(--font-site);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+ul,
+li {
+    list-style: none;
+}
+
+/* Clases generales */
+.wrapper {
+    position: relative;
+    width: var(--wrapper-width);
+    margin: 0 auto;
+}

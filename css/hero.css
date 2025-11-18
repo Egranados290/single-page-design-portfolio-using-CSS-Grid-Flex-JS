@@ -1,0 +1,156 @@
+main {
+    position: relative;
+    margin-top: 40px;
+
+    .container_main {
+        /* flex */
+        display: flex;
+        gap: var(--gap-main);
+        flex-direction: column;
+
+        .hero {
+            display: flex;
+            gap: var(--gap-hero);
+            flex-direction: column;
+
+            .hero_content {
+                position: relative;
+                text-align: center;
+                /* flex */
+                display: flex;
+                gap: 20px;
+                flex-direction: column;
+
+                .title_hero {
+                    font-size: var(--font-hero-heading);
+                    line-height: 120%;
+                    font-weight: 700;
+                    color: var(--color-neutral-900);
+                }
+
+                .description_hero {
+                    font-size: var(--font-hero-subheading);
+                    line-height: 28px;
+                    color: var(--color-neutral-400);
+                }
+            }
+
+            .ilustracion_card {
+                position: relative;
+                /* grid */
+                display: grid;
+                gap: 20px;
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: auto;
+                grid-template-areas:
+                    "card-1 card-1"
+                    "card-2 card-3"
+                    "card-4 card-4"
+                    "card-5 card-5"
+                    "card-6 card-6";
+
+                /* Graphic Design */
+                .card-1 {
+                    grid-area: card-1;
+                    height: 364px;
+                    background: var(--color-light-blue-500);
+                }
+
+                /* UI/UX */
+                .card-2 {
+                    grid-area: card-2;
+                    height: 182px;
+                    background: var(--color-light-yellow-500);
+                }
+
+                /* Apps */
+                .card-3 {
+                    grid-area: card-3;
+                    height: 182px;
+                    background: var(--color-light-pink-500);
+                }
+
+                /* Illustrations */
+                .card-4 {
+                    grid-area: card-4;
+                    height: 162px;
+                    background: var(--color-light-red-500);
+                }
+
+                /* Photography */
+                .card-5 {
+                    grid-area: card-5;
+                    background: var(--color-cyan-500);
+                }
+
+                /* Motion Graphics */
+                .card-6 {
+                    grid-area: card-6;
+                    height: 162px;
+                    background: var(--color-purple-500);
+                }
+
+                .card {
+                    border-radius: 8px;
+                    padding: 20px;
+                    /* flex */
+                    display: flex;
+                    align-items: end;
+                    flex-direction: column;
+                    justify-content: space-between;
+
+                    /* flex */
+                    .title_ilustracion {
+                        width: 100%;
+                        font-size: 1.5rem;
+                        font-weight: 700;
+                        line-height: 130%;
+                        color: var(--color-neutral-0);
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (width >=48rem) {
+    main {
+        .container_main {
+            .hero {
+
+                .hero_content {
+                    width: clamp(37.25rem, 15.3553rem + 45.614vw, 47rem);
+                    margin: 0 auto;
+                }
+
+                .ilustracion_card {
+                    grid-template-columns: repeat(4, 1fr);
+                    grid-template-rows: auto;
+                    grid-template-areas: "card-1 card-1 card-2 card-3"
+                        "card-1 card-1 card-4 card-4"
+                        "card-5 card-5 card-6 card-6";
+                }
+            }
+        }
+    }
+}
+
+@media (width >=81.25rem) {
+    main {
+        .container_main {
+            .hero {
+                .hero_content {
+                    width: clamp(37.25rem, 15.3553rem + 45.614vw, 47rem);
+                    margin: 0 auto;
+                }
+
+                .ilustracion_card {
+                    grid-template-columns: repeat(6, 1fr);
+                    grid-template-rows: auto;
+                    grid-template-areas: "card-1 card-1 card-2 card-3 card-5 card-5"
+                        "card-1 card-1 card-4 card-4 card-6 card-6";
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,58 @@
+.btn_consultation {
+    position: relative;
+    padding-inline: 24.27px;
+    padding-block: 12px;
+    border-radius: 100px;
+    font-weight: 700;
+    line-height: 150%;
+    font-size: 1rem;
+    color: var(--color-neutral-0);
+    background: var(--color-neutral-900);
+}
+
+
+.btn {
+    font-size: 1rem;
+    line-height: 150%;
+    padding-block: 16px;
+    padding-inline: 48.28px;
+    border-radius: 100px;
+    font-weight: 700;
+    border: 2px solid var(--color-neutral-200);
+    color: var(--color-neutral-0);
+    background: var(--color-light-red-500);
+
+    &:hover {
+        background: var(--color-light-yellow-500);
+    }
+
+    &:active {
+        background: var(--color-light-red-500);
+        box-shadow: var(--color-light-red-500) 0px 1px 4px, var(--color-light-red-500) 0px 0px 0px 2px;
+    }
+}
+
+.btn_book {
+    border: 2px solid var(--color-neutral-900);
+}
+
+.btn_header {
+    background: var(--color-neutral-900);
+
+    &:hover {
+        background: var(--color-light-blue-500);
+    }
+
+    &:active {
+        background: var(--color-neutral-900);
+        box-shadow: var(--color-neutral-900) 0px 1px 4px, var(--color-neutral-900) 0px 0px 0px 2px;
+    }
+}
+
+
+@media (width >=48rem) {
+    .btn_consultation {
+        padding-block: 16px;
+        padding-inline: 48.28px;
+    }
+}

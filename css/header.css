@@ -1,0 +1,10 @@
+header {
+    position: relative;
+
+    .container_header {
+        /* flex */
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+}

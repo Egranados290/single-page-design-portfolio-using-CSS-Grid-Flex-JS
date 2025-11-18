@@ -1,0 +1,52 @@
+.work {
+    position: relative;
+    overflow-x: clip;
+    /* flex */
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-direction: column;
+
+    .content_work {
+
+        h1 {
+            font-size: 2.5rem;
+            line-height: 120%;
+            text-align: center;
+            font-weight: 700;
+            text-align: center;
+            color: var(--color-neutral-900);
+        }
+    }
+
+    .slider_work {
+        position: relative;
+        /* flex */
+        display: flex;
+        gap: 20px;
+
+        li {
+            position: relative;
+            width: var(--width-img-slider);
+            height: auto;
+        }
+    }
+
+    .button_slider {
+        /* flex */
+        display: flex;
+        gap: 16px;
+
+        .btn_slider {
+            position: relative;
+            width: var(--width-button-slider);
+            height: var(--width-button-slider);
+            border-radius: 50%;
+            background: var(--color-neutral-900);
+            /* flex */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+}

@@ -1,0 +1,27 @@
+:root {
+    --color-neutral-900: hsl(0, 0%, 1%);
+    --color-neutral-400: hsl(30, 4%, 40%);
+    --color-neutral-200: hsl(28, 100%, 97%);
+    --color-neutral-0: hsl(0, 0%, 100%);
+    --color-light-red-500: hsl(7, 69%, 62%);
+    --color-light-blue-500: hsl(252, 66%, 62%);
+    --color-light-yellow-500: hsl(28, 89%, 67%);
+    --color-light-pink-500: hsl(0, 78%, 79%);
+    --color-cyan-500: hsl(172, 46%, 57%);
+    --color-purple-500: hsl(314, 45%, 23%);
+
+    /* Fuentes */
+    --font-site: "Plus Jakarta Sans", sans-serif;
+    --font-hero-heading: clamp(2.5rem, 1.5458rem + 4.0712vw, 3.5rem);
+    --font-hero-subheading: 1.125rem;
+
+    /* Anchos de contenedores */
+    --wrapper-width: clamp(21.4375rem, 4.5581rem + 72.0188vw, 69.375rem);
+    --width-hero-container: clamp(37.25rem, 15.3553rem + 45.614vw, 47rem);
+    --width-img-slider: clamp(16.875rem, -0.4198rem + 73.7913vw, 35rem);
+    --width-button-slider: clamp(3rem, 2.0458rem + 4.0712vw, 4rem);
+
+    /* Separacion gap */
+    --gap-hero: clamp(1.25rem, -0.6633rem + 8.1633vw, 5rem);
+    --gap-main: clamp(4rem, 2.2143rem + 7.619vw, 7.5rem);
+}
